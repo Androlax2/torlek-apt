@@ -1,0 +1,23 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Torlek
+Label: Torlek
+Suite: alpha
+Codename: alpha
+Date: Wed, 16 Dec 2026 20:23:50 GMT
+Architectures: amd64 arm64
+Components: main
+Description: Torlek alpha packages, built from published release archives
+SHA256:
+ e3fc8f7b7ef7e30bf3dc95c17b452b7be8845576f02372bd9439e08b6710bbbf             3823 main/binary-amd64/Packages
+ 599568bfd82b6cbb28e3253d632b804e4e61ffe99b01f7a4976eae7295c75d1c              921 main/binary-amd64/Packages.gz
+ 97c9865119663e9faba90c5a6dc049e79d64ea422054f6fa799989f4800c470d             3823 main/binary-arm64/Packages
+ 68321fa38249995e9c8ca19f7feaed85e20434a29e4d4b1ba861ed53e33ff252              921 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQ5ipqLOJYD/X0qX/cQm+fvoK4rtwUCayLzVgAKCRAQm+fvoK4r
+t4e/AP9lSPwH3mhY7DWhO8QH1HwYYhHrMiCNhToV2gJHgw87hwEAtnPfh+eosh4C
+zQB2fLaIzYlVHzjfwIEq9ohd5c6o2AY=
+=Hw43
+-----END PGP SIGNATURE-----
